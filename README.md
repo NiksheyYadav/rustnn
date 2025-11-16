@@ -26,6 +26,9 @@ Run the training example
 cargo run --bin train
 ```
 
+Dataset Link
+https://github.com/teavanist/MNIST-JPG
+
 Design notes
 - This intentionally keeps shapes simple: column vectors (n x 1). The example uses single-sample training.
 - Small, clear code to follow the training pipeline: forward, compute loss, backprop, update, check convergence.
